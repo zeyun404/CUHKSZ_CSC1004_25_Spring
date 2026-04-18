@@ -1,0 +1,4 @@
+Different Effects of Food (10 pts) Different types of food are generated randomly. You simply need to add two additional types of food. Some foods may increase the snake's length of two units, while others may change (speed or slow) the snake's speed. Different types of food should be distinguished by using different colors.
+Adding Obstacles (5 pts) The game ends if the snake collides with obstacles, you can randomly generate obstacles in the game scene adding extra challenges.
+Dynamic velocity (5 pts) As time passes, You can gradually increase the snake's movement speed.
+menu screen (5 pts) You can customize the theme to design a game menu that includes two button controls: 'Start Game' and 'Exit Game'.
